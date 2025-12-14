@@ -1,0 +1,1 @@
+﻿SELECT u.UserID,u.Username,u.PasswordHash,u.Fullname,u.RoleId,r.RoleName FROM Users u  INNER JOIN Roles r ON u.RoleId=r.RoleID WHERE u.username='nganle'
